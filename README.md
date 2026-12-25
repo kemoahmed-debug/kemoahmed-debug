@@ -1,16 +1,14 @@
-## Hi there 👋
+# عبدالكريم أحمد
 
-<!--
-**kemoahmed-debug/kemoahmed-debug** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+أبني أدوات عربية مدعومة بالذكاء الاصطناعي.
+I build Arabic AI-assisted tools.
 
-Here are some ideas to get you started:
+## أعمل على
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **مُذاكر** — تطبيق مذاكرة يوزّع المنهج على أيامك حسب الامتحانات، ويبني خطة يومية ومراجعات تلقائية. ([الريبو](https://github.com/kemoahmed-debug/mozaker))
+- إعداد مساعد ذكاء اصطناعي (AI assistant setup).
+- قناة **Quran Shorts** على يوتيوب.
+
+## تواصل
+
+- GitHub: [@kemoahmed-debug](https://github.com/kemoahmed-debug)
